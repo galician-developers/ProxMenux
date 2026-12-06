@@ -3040,6 +3040,40 @@
     "os": ""
   },
   {
+    "name": "camera.ui",
+    "slug": "camera-ui",
+    "desc": "camera.ui is a local-first camera and NVR platform that brings RTSP, ONVIF and brand-plugin cameras into one system with live view, object, face and sound detection, and continuous or event recording. It connects to HomeKit, Home Assistant and MQTT and has a visual automation editor. Episodes, search, push clips and MP4 export need a paid camera.ui Pro subscription.",
+    "script": "ct/camera-ui.sh",
+    "script_url": "https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/camera-ui.sh",
+    "script_url_mirror": "https://git.community-scripts.org/community-scripts/ProxmoxVE/raw/branch/main/ct/camera-ui.sh",
+    "type": "lxc",
+    "type_id": "nm9bra8mzye2scg",
+    "categories": [
+      "scriptcat00015"
+    ],
+    "category_names": [
+      "NVR & Cameras"
+    ],
+    "notes": [],
+    "port": 3443,
+    "website": "https://cameraui.com/",
+    "documentation": "https://docs.cameraui.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/cameraui/camera.ui@master/.github/logo.png",
+    "updateable": true,
+    "privileged": false,
+    "has_arm": false,
+    "is_dev": true,
+    "execute_in": [
+      "lxc"
+    ],
+    "config_path": "",
+    "default_credentials": {
+      "username": "admin",
+      "password": "admin"
+    },
+    "os": ""
+  },
+  {
     "name": "Cap",
     "slug": "cap",
     "desc": "Cap is an open-source alternative to Loom. Record your screen and camera with the Cap desktop app or the browser, upload to your own server and share each recording by link, with comments, reactions and viewer analytics.",
@@ -6300,6 +6334,40 @@
     "config_path": "",
     "default_credentials": {
       "username": "root",
+      "password": ""
+    },
+    "os": ""
+  },
+  {
+    "name": "EdgeEver",
+    "slug": "edgeever",
+    "desc": "EdgeEver is an AI-native note-taking app and Evernote/Obsidian alternative with rich notes, tables, whiteboards, mind maps and posters. It syncs instantly across its web, desktop and mobile apps, and adds a web clipper, importers for Evernote, Obsidian and Notion, and a remote MCP server for AI agents.",
+    "script": "ct/edgeever.sh",
+    "script_url": "https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/edgeever.sh",
+    "script_url_mirror": "https://git.community-scripts.org/community-scripts/ProxmoxVE/raw/branch/main/ct/edgeever.sh",
+    "type": "lxc",
+    "type_id": "nm9bra8mzye2scg",
+    "categories": [
+      "scriptcat00012"
+    ],
+    "category_names": [
+      "Documents & Notes"
+    ],
+    "notes": [],
+    "port": 8787,
+    "website": "https://edgeever.org",
+    "documentation": "https://github.com/tianma-if/edgeever/blob/main/docs/deploy-docker.md",
+    "logo": "https://cdn.jsdelivr.net/gh/tianma-if/edgeever@main/assets/brand/edgeever-icon.svg",
+    "updateable": true,
+    "privileged": false,
+    "has_arm": false,
+    "is_dev": true,
+    "execute_in": [
+      "lxc"
+    ],
+    "config_path": "",
+    "default_credentials": {
+      "username": "admin",
       "password": ""
     },
     "os": ""
@@ -24668,6 +24736,40 @@
       "vm"
     ],
     "config_path": "",
+    "os": ""
+  },
+  {
+    "name": "TryPost",
+    "slug": "trypost",
+    "desc": "TryPost is an open-source social media scheduler. It plans, schedules and publishes posts to Instagram, TikTok, LinkedIn, X, YouTube, Bluesky, Mastodon and more from one calendar, with posting queues, approvals, an ideas board and per-channel insights. A REST API and an MCP server let scripts and AI agents create posts too.",
+    "script": "ct/trypost.sh",
+    "script_url": "https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/trypost.sh",
+    "script_url_mirror": "https://git.community-scripts.org/community-scripts/ProxmoxVE/raw/branch/main/ct/trypost.sh",
+    "type": "lxc",
+    "type_id": "nm9bra8mzye2scg",
+    "categories": [
+      "scriptcat00019"
+    ],
+    "category_names": [
+      "Automation & Scheduling"
+    ],
+    "notes": [],
+    "port": 80,
+    "website": "https://trypost.it/",
+    "documentation": "https://github.com/trypostit/trypost",
+    "logo": "https://cdn.jsdelivr.net/gh/trypostit/trypost@main/public/favicon.svg",
+    "updateable": true,
+    "privileged": false,
+    "has_arm": false,
+    "is_dev": true,
+    "execute_in": [
+      "lxc"
+    ],
+    "config_path": "",
+    "default_credentials": {
+      "username": "admin@example.com",
+      "password": ""
+    },
     "os": ""
   },
   {
